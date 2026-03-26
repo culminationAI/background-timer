@@ -1,0 +1,10 @@
+{
+  "name": "background-timer",
+  "version": "0.1.0",
+  "description": "Background timer with task notifications — set delayed checks without blocking conversation",
+  "author": {
+    "name": "culminationAI"
+  },
+  "license": "MIT",
+  "keywords": ["timer", "notification", "background", "async", "heartbeat"]
+}
